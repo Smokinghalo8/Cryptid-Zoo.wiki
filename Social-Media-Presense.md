@@ -1,9 +1,6 @@
-Bluesky:
-Itch.io:
-Steam:
+#Social Media
 
-
-
-
-
-Email:
+> Bluesky:
+> Itch.io:
+> Steam:
+> Email:
