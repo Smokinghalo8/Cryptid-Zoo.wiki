@@ -1,5 +1,7 @@
-Tyler
-Ethan
-David
-Brayden
-Krista
+# Team Members
+
+> - Tyler
+> - Ethan
+> - David
+> - Brayden
+> - Krista
