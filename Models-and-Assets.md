@@ -2,7 +2,6 @@
 1. Wendigo Scene: Forest
 > - Water.gdshader --> Brayden Fairchild
 > - World Model --> Tyler Robertson
-> - PineTreeModel --> Tyler Robertson
 > - Wendigo AI --> Brayden Fairchild
 
 
@@ -20,4 +19,5 @@
 
 
 # External Assets Used
-> - something
+1. Wendigo Scene: Forest
+> - PineTreeModel --> ???
